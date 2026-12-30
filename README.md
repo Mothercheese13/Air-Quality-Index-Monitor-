@@ -1,5 +1,5 @@
 
-This was a group project; We	integrated a programmable Arduino UNO board, a DHT-11 sensor, and an MQ-135 sensor to detect the quality of the surrounding air. 
+This was a group project; We	integrated a programmable ELEGOO UNO board, a DHT-11 sensor, and an MQ-135 sensor to detect the quality of the surrounding air. 
 To add on, I linked a 16×2 LCD module with the Arduino UNO by connecting the required power, ground, and digital signal lines for reliable hardware communication. 
 
 
